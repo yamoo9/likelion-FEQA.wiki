@@ -27,7 +27,7 @@ Array.prototype.map.call(배열, function(요소){
 }) // [2, 3, 4]
 ```
 
-### 실전에서는 [Function.prototype.call](http://function.prototype.call/) 를 어떻게 사용하나요?
+### 실전에서는 Function.prototype.call 을 어떻게 사용하나요?
 
 프로토타입 메소드(=부모가 가진 메소드)를 호출할 때 가장 실용적으로 사용할 수 있습니다.<br />
 예를 들어.. 아래의 코드는 HTML 문서에서 `div` 태그를 모두 가져와 `디비젼배열` 이라는 변수 안에 모두 담습니다.<br />
@@ -37,7 +37,7 @@ const 디비젼목록 = document.getElementsByTagName('div')
 ```
 
 그런데 `디비젼배열` 안에서 모든 텍스트를 긁어서 배열로 만드는 코드를 만들고 싶단 말이죠?<br />
-저것도 배열이니 `[Array.prototype.map](http://Array.prototype.map)` 을 사용하면 가장 깔끔하게 코드를 짤수 있을것 같습니다.. <br />
+저것도 배열이니Array.prototype.map 을 사용하면 가장 깔끔하게 코드를 짤수 있을것 같습니다.. <br />
 그러니까 이런 식으로요..<br />
 
 ```jsx
