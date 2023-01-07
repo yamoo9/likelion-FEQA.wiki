@@ -1,0 +1,1 @@
+- [질문(이슈) 바로가기](https://github.com/yamoo9/likelion-FEQA/issues)
