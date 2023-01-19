@@ -1,4 +1,4 @@
-[eslint는 ECMA스크립트 코드를 분석해서 패턴이 나오면 보고를 해 주는 프로그램](https://eslint.org/docs/latest/use/getting-started)입니다. 
+[eslint는 ECMA스크립트 코드를 분석해서 특정 패턴을 발견하면 보고를 해 주는 프로그램](https://eslint.org/docs/latest/use/getting-started)입니다. 
 
 [사용하기로 결정한 룰](https://eslint.org/docs/latest/rules/)에 따라 특정 코드 패턴을 에러로 처리할수도 있고,
 
@@ -379,7 +379,7 @@ git은 커밋을 할때 이벤트를 내뿜는데, 이 기능을 응용하면 �
 
 git hook에 대한 간략한 설명은 아래의 문서를 참조하세요.
 
-[Git hook 이란?](https://www.notion.so/Git-hook-df2f79e9e69344bb9c61fda7c08e2508)
+[Git hook 이란?](https://github.com/yamoo9/likelion-FEQA/wiki/Git-hook-%EC%9D%B4%EB%9E%80%3F)
 
 ## 1-3-b `github cli` 로 github에 push 하기
 
