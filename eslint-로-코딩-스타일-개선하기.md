@@ -36,7 +36,6 @@
 ### 2부
 
 1. [eslint-plugin-functional](https://github.com/eslint-functional/eslint-plugin-functional) 로 함수형 프로그래밍 룰 적용하기
-2. 함수형 프로그래밍 룰 보충하기
 
 ### 마무리
 
