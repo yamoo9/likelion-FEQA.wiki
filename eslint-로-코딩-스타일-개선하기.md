@@ -542,6 +542,6 @@ vscode에서는 `settings.json` 을 수정해서  eslint 지원을 켤 수 있�
 ```json
 "editor.formatOnSave": true,
 "editor.codeActionsOnSave": {
-	"source.fixAll.eslint": true
+  "source.fixAll.eslint": true
 }
 ```
