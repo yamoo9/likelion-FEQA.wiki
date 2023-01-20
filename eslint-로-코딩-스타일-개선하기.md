@@ -411,7 +411,7 @@ git hook은 쉘 스크립트로 만들어야 하는데, 쉘 스크립트도 쉽�
 
 [lint-staged : git 에 커밋할 때 stage 상태가 된 파일에 대해 eslint를 실행하는 git hook을 만들어주는 프로그램](https://github.com/okonet/lint-staged)
 
-[mrm 을 쓰면 한번에 설치할 수 있습니다.](https://github.com/sapegin/mrm)
+위 도구들은 [mrm 을 쓰면 한번에 설치할 수 있습니다.](https://github.com/sapegin/mrm)
 
 아래의 커맨드를 입력하세요
 
