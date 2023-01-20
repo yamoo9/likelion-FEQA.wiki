@@ -545,3 +545,23 @@ vscode에서는 `settings.json` 을 수정해서  eslint 지원을 켤 수 있�
   "source.fixAll.eslint": true
 }
 ```
+
+## prettier와 함께 사용하기
+`prettier` 와 `eslint`는 스타일을 교정하는 부분에서 기능 충돌이 생깁니다.
+
+그래서 `eslint-config-prettier` 라는 `eslint`의 플러그인으로 `prettier`의 기능을 끄는 방법을 많이 씁니다.
+
+아래의 커맨드로 `eslint-config-prettier`를 설치하세요.
+```jsx
+npm i eslint-config-prettier -D
+```
+
+그리고 `eslint`의 extends 설정에 'prettier' 라는 문자열을 추가해주세요.
+
+이런 모습이 되겠네요.
+
+```json
+{
+  "extends": ["eslint:recommended", "prettier"]
+}
+```
