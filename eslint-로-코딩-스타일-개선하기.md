@@ -171,8 +171,6 @@ rules 안에 이런 내용을 추가해주세요.
   rules: {
     // var는 사용할 수 없다
     'no-var': ['error'],
-    // 들여쓰기는 탭문자
-    indent: ['error', 'tab'],
     // 줄바꿈은 유닉스 스타일로 통일하겠다
     'linebreak-style': ['error', 'unix'],
     // 세미콜론은 사용하지 않겠다(타입스크립트 프로젝트에서 권장)
