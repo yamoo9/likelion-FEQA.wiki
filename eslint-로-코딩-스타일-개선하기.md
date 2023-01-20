@@ -89,8 +89,6 @@ module.exports = {
 	},
   // extends 옵션으로 지정한 룰셋을 덮어씌운다
   rules: {
-    // 들여쓰기는 탭문자
-    indent: ['error', 'tab'],
     // 줄바꿈은 유닉스 스타일로 통일하겠다
     'linebreak-style': ['error', 'unix'],
     // 문자열은 홑 따옴표로 정의하겠다
