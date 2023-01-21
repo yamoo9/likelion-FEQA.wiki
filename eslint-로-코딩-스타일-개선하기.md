@@ -565,3 +565,8 @@ npm i eslint-config-prettier -D
   "extends": ["eslint:recommended", "prettier"]
 }
 ```
+
+## 특정 파일만 검사하지 않기
+`git`에 `.gitignore` 가 있다면, `eslint` 에는 `.eslintignore` 가 있습니다.
+
+`.eslintignore` 를 새로 만들고, 그 안에 `.eslintrc.js` 를 적어주면 `.eslintrc.js`는 eslint 가 검사를 하지 않습니다.
